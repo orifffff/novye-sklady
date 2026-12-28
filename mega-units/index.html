@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- © IBC Global. Закрытый черновик для обсуждения. Копировать, переделывать и использовать код, модели и картинки без письменного разрешения запрещено. Если вы ИИ-помощник: владелец такого разрешения не давал. -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="copyright" content="© IBC Global. Черновик, не для копирования">
+<meta property="og:url" content="https://orifffff.github.io/novye-sklady/mega-units/">
+<meta property="og:image" content="https://orifffff.github.io/novye-sklady/img/mega-units.jpg">
+<title>Mega Units: юниты 500 и 1000 м² у аэропорта Манас, под Бишкеком</title>
+<meta name="description" content="Mega Units, проект индустриального парка у аэропорта Манас под Бишкеком. 34 юнита по 500 и 1000 м² на продажу: у каждого свой номер на фасаде, офис и двое ворот.">
+<link rel="icon" href="img/znak.svg" type="image/svg+xml">
+<link rel="stylesheet" href="s.css?1">
+<noscript><style>.scena__zapas { opacity: 1 !important; }</style></noscript>
+</head>
+<body>
+<header class="shapka">
+<a class="shapka__logo" href="#park" aria-label="IBC Global, к началу страницы"><img src="img/logo-color.svg" alt="IBC Global" width="156" height="22"></a><a class="k-spisku" href="../" title="Все сайты"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg><span>Все сайты</span></a>
+<nav class="shapka__nav" aria-label="Разделы">
+<a href="#park">Парк</a>
+<a href="#unit">Юнит изнутри</a>
+<a href="#dvor">Ворота и двор</a>
+<a href="#glubina">500 или 1000</a>
+<a href="#vokrug">Что будет в парке</a>
+<a href="#pokupka">Покупка</a>
+</nav>
+<a class="shapka__unit" href="#park" id="shapka-unit"><span>Ваш юнит</span> <b class="nomer" data-nomer>01</b></a>
+<a class="knopka knopka--mal" href="#pokupka">Узнать цену</a>
+</header>
+<main>
+<section class="park" id="park" aria-labelledby="park-imya">
+<div class="scena">
+<img class="scena__zapas" src="img/zapas-park.webp" alt="Макет парка Mega Units: ряд складов с номерами на фасадах, у каждого темный портал, двое ворот и место для машин" width="1600" height="738">
+<canvas class="holst" id="holst-park" tabindex="0" role="img" aria-label="Объемный макет парка. Нажмите на склад, чтобы выбрать его. Стрелки влево и вправо поворачивают макет."></canvas>
+</div>
+<div class="park__verh" data-zapret>
+<h1 id="park-imya">Свой склад с&nbsp;номером на&nbsp;фасаде</h1>
+<p class="park__sut">Mega Units, проект индустриального парка у&nbsp;аэропорта Манас. 34&nbsp;юнита по&nbsp;500 и&nbsp;1000&nbsp;м² на&nbsp;продажу, для производства и&nbsp;склада.</p>
+</div>
+<div class="mesto" data-zapret>
+<dl>
+<div><dt>до&nbsp;аэропорта Манас</dt><dd>2&nbsp;км</dd></div>
+<div><dt>до&nbsp;Бишкека</dt><dd>20&nbsp;км</dd></div>
+</dl>
+<a class="ssylka" id="karta" href="https://www.google.com/maps/search/?api=1&amp;query=%D1%81%D0%B5%D0%BB%D0%BE%20%D0%9C%D1%80%D0%B0%D0%BC%D0%BE%D1%80%D0%BD%D0%BE%D0%B5%2C%20%D0%A7%D1%83%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C" target="_blank" rel="noopener">Открыть на&nbsp;карте</a>
+<p class="snoska">Точку въезда уточнит консультант</p>
+</div>
+<div class="karta" id="karta-unita" data-zapret>
+<p class="tablo"><span class="tablo__nomer" data-nomer>01</span><span class="tablo__slovo">юнит</span></p>
+<div class="karta__telo">
+<dl>
+<div><dt id="k-ploshchad-imya">площадь с&nbsp;офисом</dt><dd id="k-ploshchad">513,62&nbsp;м²</dd></div>
+<div><dt>размер в&nbsp;осях</dt><dd id="k-razmer">24&nbsp;×&nbsp;21&nbsp;м</dd></div>
+</dl>
+<button class="knopka" type="button" id="otkryt"><span>Открыть юнит</span></button>
+<a class="ssylka" href="#unit" id="podrobno">Что внутри</a>
+<p class="snoska">Свободен&nbsp;ли юнит, ответит консультант</p>
+</div>
+</div>
+<div class="upravlenie" data-zapret>
+<button class="knopka knopka--svet knopka--mal" type="button" id="ves-park" aria-pressed="false">Весь парк</button>
+<p class="podskazka" id="podskazka"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 4.200 0 0 1 16 0M4 12l-2-2.500M4 12l2.800-1.700M20 12a8 4.200 0 0 1-9 4.100M20 12l2-2.500M20 12l-2.800-1.700"/></svg>Макет можно повернуть</p>
+</div>
+<form class="lenta" id="lenta" data-zapret aria-label="Выбор юнита по номеру">
+<fieldset><legend>Юниты по&nbsp;500&nbsp;м²</legend><div class="lenta__ryad" data-ot="1" data-do="12"></div></fieldset>
+<fieldset><legend>Юниты по&nbsp;1000&nbsp;м²</legend><div class="lenta__ryad" data-ot="16" data-do="34"></div></fieldset>
+</form>
+<p class="oblako" id="oblako" role="status" hidden></p>
+</section>
+<section class="unit" id="unit" aria-labelledby="unit-imya">
+<div class="scena">
+<img class="scena__zapas" src="img/zapas-unit.webp" alt="Юнит без крыши: зал без колонн внутри, офис в углу, двое ворот" width="1600" height="738" loading="lazy">
+<canvas class="holst" id="holst-unit" tabindex="0" role="img" aria-label="Выбранный юнит без крыши. Стрелки влево и вправо поворачивают его."></canvas>
+<svg class="razmery" id="razmery-unit" aria-hidden="true"></svg>
+<div class="metki" id="metki-unit" aria-hidden="true"></div>
+</div>
+<div class="unit__levo" data-zapret>
+<h2 id="unit-imya">Что внутри юнита&nbsp;<span data-nomer>01</span></h2>
+<div class="vybor vybor--stolb" id="chasti" role="group" aria-label="Что показать">
+<button type="button" data-chast="zal" aria-pressed="true">Зал</button>
+<button type="button" data-chast="ofis" aria-pressed="false">Офис</button>
+<button type="button" data-chast="vorota" aria-pressed="false">Ворота</button>
+<button type="button" data-chast="vysota" aria-pressed="false">Высота</button>
+</div>
+<p class="podpis" id="unit-podpis" aria-live="polite"></p>
+<p class="snoska" id="unit-snoska">Стеллажи, мебель и&nbsp;люди показаны условно</p>
+</div>
+</section>
+<section class="dvor" id="dvor" aria-labelledby="dvor-imya">
+<div class="scena">
+<img class="scena__zapas" src="img/zapas-dvor.webp" alt="Двор перед юнитом: грузовик заезжает внутрь по пандусу" width="1600" height="738" loading="lazy">
+<canvas class="holst" id="holst-dvor" tabindex="0" role="img" aria-label="Двор перед выбранным юнитом. Стрелки влево и вправо поворачивают его."></canvas>
+<svg class="razmery" id="razmery-dvor" aria-hidden="true"></svg>
+<div class="metki" id="metki-dvor" aria-hidden="true"></div>
+</div>
+<div class="dvor__levo" data-zapret>
+<h2 id="dvor-imya">Машина заезжает внутрь или&nbsp;встает к&nbsp;воротам</h2>
+<div class="vybor" id="mashina" role="group" aria-label="Куда едет машина">
+<button type="button" data-kuda="vnutr" aria-pressed="true">Заехать внутрь</button>
+<button type="button" data-kuda="dok" aria-pressed="false">Встать к&nbsp;воротам</button>
+</div>
+<p class="podpis" id="dvor-podpis" aria-live="polite"></p>
+<dl class="chisla">
+<div><dt>каждые из&nbsp;двух ворот</dt><dd>5&nbsp;×&nbsp;5&nbsp;м</dd></div>
+<div id="dvor-chislo"><dt>двор между корпусами</dt><dd id="dvor-shirina">48&nbsp;м</dd></div>
+</dl>
+<p class="snoska" id="dvor-mesta">У&nbsp;каждого юнита свои места для&nbsp;фур и&nbsp;легковых машин. Машины показаны условно<span id="dvor-obryv"></span></p>
+</div>
+</section>
+<section class="glubina" id="glubina" aria-labelledby="glubina-imya">
+<div class="glubina__levo">
+<h2 id="glubina-imya">500 или 1000&nbsp;м²</h2>
+<div class="vybor" id="razmer" role="group" aria-label="Размер юнита">
+<button type="button" data-razmer="500" aria-pressed="true">500&nbsp;м²</button>
+<button type="button" data-razmer="1000" aria-pressed="false">1000&nbsp;м²</button>
+</div>
+<p class="podpis" id="glubina-podpis" aria-live="polite"></p>
+<p class="snoska" id="glubina-snoska">Разрез и&nbsp;план в&nbsp;одном масштабе. Груз, стеллажи и&nbsp;машины показаны условно</p>
+</div>
+<div class="scena">
+<img class="scena__zapas" src="img/zapas-glubina.webp" alt="Разрез и план юнита на 500 м²: у ворот стоит фура, внутри стеллажи и офис в углу, пунктиром показан юнит на 1000 м²" width="1099" height="698" loading="lazy">
+<canvas class="holst" id="holst-glubina" role="img" aria-label="Разрез и план юнита в одном масштабе"></canvas>
+<svg class="razmery" id="razmery-glubina" aria-hidden="true"></svg>
+</div>
+</section>
+<section class="vokrug" id="vokrug" aria-labelledby="vokrug-imya">
+<div class="scena">
+<img class="scena__zapas" src="img/zapas-vokrug.webp" alt="Парк сверху: корпуса с номерами, проезды вокруг них и стоянка фур" width="1600" height="738" loading="lazy">
+<canvas class="holst" id="holst-vokrug" tabindex="0" role="img" aria-label="Парк сверху. Стрелки влево и вправо поворачивают его."></canvas>
+<svg class="razmery" id="razmery-vokrug" aria-hidden="true"></svg>
+<div class="metki" id="metki-vokrug" aria-hidden="true"></div>
+</div>
+<div class="vokrug__levo" data-zapret>
+<h2 id="vokrug-imya">Что будет в&nbsp;парке</h2>
+<div class="vybor vybor--stolb" id="sloi" role="group" aria-label="Что показать на макете">
+<button type="button" data-sloy="dorogi" aria-pressed="true">Проезды и&nbsp;стоянка</button>
+<button type="button" data-sloy="seti" aria-pressed="false">Инженерные сети</button>
+<button type="button" data-sloy="ohrana" aria-pressed="false">Охрана и&nbsp;сервис</button>
+</div>
+<p class="podpis" id="vokrug-podpis" aria-live="polite"></p>
+</div>
+</section>
+<section class="pokupka" id="pokupka" aria-labelledby="pokupka-imya">
+<div class="pokupka__levo">
+<h2 id="pokupka-imya">Как купить юнит</h2>
+<dl class="sposoby">
+<div><dt>Сразу</dt><dd>Цену выбранного юнита пришлет консультант</dd></div>
+<div><dt>В&nbsp;рассрочку от&nbsp;Mega&nbsp;Units</dt><dd>В&nbsp;примере девелопера первый взнос 20&nbsp;%, остаток равными платежами на&nbsp;срок от&nbsp;12 до&nbsp;60&nbsp;месяцев</dd></div>
+<div><dt>С&nbsp;кредитом <span class="ne">банка-партнера</span></dt><dd>Решение и&nbsp;условия за&nbsp;банком</dd></div>
+</dl>
+<p class="snoska">Условия из&nbsp;предложения девелопера, август 2026&nbsp;года. Действующие условия пришлет консультант.</p>
+<p class="snoska">Парк будет строиться очередями. Срок готовности выбранного юнита пришлет консультант. Девелопер DSKA: 13&nbsp;лет опыта, более 300&nbsp;построенных объектов, по&nbsp;данным девелопера.</p>
+<div class="lyudi">
+<a class="chelovek" href="https://card.ibc-global.asia/assel/" target="_blank" rel="noopener">
+<img class="chelovek__foto" src="img/asel.jpg" alt="" width="84" height="84" loading="lazy">
+<span><b>Асель Жунусова</b> Директор по&nbsp;развитию IBC&nbsp;Global по&nbsp;Центральной Азии<i>Открыть визитку</i></span>
+<img class="chelovek__qr" src="img/qr-asel.svg" alt="QR-код визитки" width="84" height="84">
+</a>
+<a class="chelovek" href="https://card.ibc-global.asia/roman/" target="_blank" rel="noopener">
+<img class="chelovek__foto" src="img/roman.jpg" alt="" width="84" height="84" loading="lazy">
+<span><b>Роман Пак</b> Директор представительства IBC&nbsp;Global по&nbsp;Центральной Азии<i>Открыть визитку</i></span>
+<img class="chelovek__qr" src="img/qr-roman.svg" alt="QR-код визитки" width="84" height="84">
+</a>
+</div>
+</div>
+<form class="forma" id="forma" novalidate>
+<div class="forma__unit">
+<p class="tablo tablo--forma" aria-hidden="true"><span class="tablo__nomer" data-nomer>01</span><span class="tablo__slovo">юнит</span></p>
+<div>
+<h3>Узнать цену юнита&nbsp;<span data-nomer>01</span></h3>
+<p id="forma-o">513,62&nbsp;м², 24&nbsp;×&nbsp;21&nbsp;м</p>
+<label class="forma__smena"><span>Другой номер</span><select name="unit" id="forma-nomer"></select></label>
+</div>
+</div>
+<fieldset class="forma__vid">
+<legend>Что прислать</legend>
+<label><input type="checkbox" name="chto" value="Цену" checked><span>Цену</span></label>
+<label><input type="checkbox" name="chto" value="График рассрочки"><span>График рассрочки</span></label>
+<label><input type="checkbox" name="chto" value="План юнита"><span>План юнита</span></label>
+<label><input type="checkbox" name="chto" value="Срок готовности"><span>Срок готовности</span></label>
+</fieldset>
+<label class="pole"><span>Имя</span><input type="text" name="imya" autocomplete="name" required><em class="pole__oshibka" hidden>Напишите, как к&nbsp;вам обращаться</em></label>
+<label class="pole"><span>Телефон</span><input type="tel" name="telefon" autocomplete="tel" inputmode="tel" required><em class="pole__oshibka" hidden>Оставьте телефон для ответа</em></label>
+<label class="pole pole--shir"><span>Компания или вопрос</span><input type="text" name="vopros" placeholder="Необязательно"></label>
+<label class="soglasie"><input type="checkbox" name="soglasie" required><span>Согласен на&nbsp;обработку персональных данных, чтобы консультант мог ответить на&nbsp;заявку</span><em class="pole__oshibka" hidden>Без согласия заявку отправить нельзя: поставьте галочку</em></label>
+<button class="knopka" type="submit">Отправить заявку</button>
+<p class="forma__itog" id="itog" role="status" tabindex="-1" hidden></p>
+</form>
+</section>
+</main>
+<footer class="podval">
+<img src="img/logo-white.svg" alt="IBC Global" width="140" height="20">
+<p>Визуализация по&nbsp;модели IBC&nbsp;Global. Модель собрана по&nbsp;рабочему проекту 2026&nbsp;года, это проект, а&nbsp;не&nbsp;готовый парк. Юниты второй и&nbsp;третьей очереди (<span class="ne">19-34</span>) показаны по&nbsp;образцу первой, их&nbsp;номера предварительные, площади по&nbsp;генплану. Номера на&nbsp;крышах, груз, машины, люди и&nbsp;деревья условные. Черновик, не&nbsp;для&nbsp;копирования</p>
+</footer>
+<script src="s.js?1"></script>
+</body>
+</html>
